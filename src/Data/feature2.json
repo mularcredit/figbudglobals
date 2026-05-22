@@ -1,0 +1,20 @@
+[
+  {
+    "img": "/assets/images/icon/04.svg",
+    "title": "Compliant HCM & Payroll",
+    "desc": "Automated PAYE, NSSF, NHIF, and Affordable Housing Levy extraction with precision KRA iTax P10 reporting.",
+    "addclass": "feature-provide-box-items style-2"
+  },
+  {
+    "img": "/assets/images/icon/05.svg",
+    "title": "Lending Infrastructure",
+    "desc": "Full-cycle Loan Origination System with automated credit scoring, M-Pesa disbursements, and portfolio risk analytics.",
+    "addclass": "feature-provide-box-items"
+  },
+  {
+    "img": "/assets/images/icon/06.svg",
+    "title": "Fleet Telemetry",
+    "desc": "High-fidelity asset tracking with fuel monitoring, driver behaviour analytics, and remote engine immobilisation.",
+    "addclass": "feature-provide-box-items style-2"
+  }
+]

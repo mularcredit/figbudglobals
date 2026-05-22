@@ -1,0 +1,22 @@
+[
+  {
+    "number": "01",
+    "title": "Scoping Session",
+    "desc": "We map your business requirements, compliance obligations, and integration needs in a structured discovery session."
+  },
+  {
+    "number": "02",
+    "title": "Rapid Deployment",
+    "desc": "Our modular architecture puts core systems live and processing real transactions within 72 hours."
+  },
+  {
+    "number": "03",
+    "title": "Integration & Training",
+    "desc": "Full API connections to M-Pesa, KRA, NSSF, and your existing systems — plus hands-on team onboarding."
+  },
+  {
+    "number": "04",
+    "title": "Ongoing Support",
+    "desc": "24/7 technical support, proactive monitoring, and continuous feature updates to keep your systems ahead."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "img": "/assets/images/icon/serviceIcon1_1.svg",
+    "title": "Institutional Security",
+    "desc": "Military grade AES-256 encryption and SOC2-ready data residency protocols designed for high-stakes enterprise operations.",
+    "addclass": "service-box style1 wow fadeInUp"
+  },
+  {
+    "img": "/assets/images/icon/serviceIcon1_2.svg",
+    "title": "Rapid Deployment",
+    "desc": "Modular architecture allows core systems to go live and process real transactions within 72 hours of onboarding.",
+    "addclass": "service-box style1 wow fadeInUp"
+  },
+  {
+    "img": "/assets/images/icon/serviceIcon1_3.svg",
+    "title": "Decision Intelligence",
+    "desc": "Real-time executive dashboards that interpret complex operational data into actionable growth strategies.",
+    "addclass": "service-box style1 active wow fadeInUp"
+  }
+]

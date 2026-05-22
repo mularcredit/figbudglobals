@@ -1,0 +1,38 @@
+[
+  {
+    "img": "/assets/images/testimoial/testimonialProfileThumb1_1.jpg",
+    "subTitle": "CFO, Apex Microfinance",
+    "title": "David Kamau",
+    "desc": "Figbud's lending system transformed how we manage our loan portfolio. The automated delinquency monitoring alone reduced our NPL ratio significantly within the first quarter."
+  },
+  {
+    "img": "/assets/images/testimoial/testimonialProfileThumb1_2.jpg",
+    "subTitle": "HR Director, Serengeti Holdings",
+    "title": "Amina Ochieng",
+    "desc": "The Zira HR platform handles our 400-employee payroll with zero errors. PAYE, NSSF, and NHIF calculations are automated and we have never had a compliance issue since deployment."
+  },
+  {
+    "img": "/assets/images/testimoial/testimonialProfileThumb1_3.jpg",
+    "subTitle": "Operations Manager, Savanna Logistics",
+    "title": "James Mutua",
+    "desc": "Strideli's fleet intelligence has cut our fuel costs by 22%. The real-time driver behaviour monitoring and engine immobilisation have paid back the investment many times over."
+  },
+  {
+    "img": "/assets/images/testimoial/testimonialProfileThumb1_1.jpg",
+    "subTitle": "CEO, NovaPay Financial",
+    "title": "Grace Wanjiku",
+    "desc": "The M-Pesa and Pesalink integrations were live within 72 hours exactly as promised. Figbud's infrastructure handles our transaction volumes without a single missed settlement."
+  },
+  {
+    "img": "/assets/images/testimoial/testimonialProfileThumb1_2.jpg",
+    "subTitle": "CTO, Kibo Ventures",
+    "title": "Samuel Otieno",
+    "desc": "What impressed us most was the depth of the API documentation and the responsiveness of the support team. True enterprise-grade software built for how African businesses actually operate."
+  },
+  {
+    "img": "/assets/images/testimoial/testimonialProfileThumb1_3.jpg",
+    "subTitle": "Finance Lead, Mara Group East Africa",
+    "title": "Christine Akinyi",
+    "desc": "Automated KRA P10 reports and bank reconciliations have freed our finance team from weeks of manual work every month. The ROI has been exceptional."
+  }
+]

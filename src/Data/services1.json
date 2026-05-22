@@ -1,0 +1,52 @@
+[
+  {
+    "icon": "/assets/images/icon/serviceIcon3_1.svg",
+    "title": "Bulk SMS",
+    "desc": "Send thousands of messages in seconds. Perfect for promotions, alerts, OTPs, and customer updates. Simple setup, instant delivery, real results."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_2.svg",
+    "title": "Web Design",
+    "desc": "Websites that look sharp and actually bring in business. Clean, fast, mobile-ready — built to make your first impression count."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_3.svg",
+    "title": "Automation",
+    "desc": "Stop doing things manually. We automate your repetitive business processes so your team can focus on what actually moves the needle."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_5.svg",
+    "title": "Business Consultation",
+    "desc": "Not sure where to start with technology? We sit down with you, understand your business, and help you make the right decisions from day one."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_6.svg",
+    "title": "Agentic AI",
+    "desc": "AI that works for you around the clock — handling queries, making decisions, and completing tasks without needing a human in the loop every time."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_5.svg",
+    "title": "MCP Solutions",
+    "desc": "Connect your AI systems with real business data and workflows using Model Context Protocol. Smart integrations that make your tools genuinely intelligent."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_1.svg",
+    "title": "ISP Services",
+    "desc": "Reliable, business-grade internet connectivity. Because everything we build for you needs a fast, stable connection to run properly."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_2.svg",
+    "title": "Enterprise Software",
+    "desc": "Custom platforms for HR, payroll, lending, fleet, and more. Software built around how your business actually operates — not the other way around."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_3.svg",
+    "title": "API Integrations",
+    "desc": "Connect your tools, payment systems, and platforms. M-Pesa, bank APIs, third-party software — we make everything talk to each other smoothly."
+  },
+  {
+    "icon": "/assets/images/icon/serviceIcon3_6.svg",
+    "title": "Digital Infrastructure",
+    "desc": "Cloud setup, data infrastructure, and the technical backbone your business needs to scale confidently. Built right the first time."
+  }
+]

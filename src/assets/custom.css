@@ -1,0 +1,205 @@
+/* ==========================================================
+   Figbud Global — Design Overrides
+   Clean. Smart. Human. Practical. Confident.
+   ========================================================== */
+
+/* --- Global font: Outfit --- */
+
+*, *::before, *::after,
+body, html,
+h1, h2, h3, h4, h5, h6,
+p, a, span, button, input, textarea, select, label {
+  font-family: 'Outfit', sans-serif !important;
+}
+
+/* --- Typography: sentence case + soften heading weights --- */
+
+.intro-wrapper.style1 .intro-content .intro-section-title .intro-title {
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  text-transform: none !important;
+}
+
+.section-title .title,
+.single-section-title {
+  font-weight: 400;
+  letter-spacing: -0.4px;
+  text-transform: none !important;
+}
+
+h1, h2, h3 {
+  font-weight: 400;
+  text-transform: none !important;
+}
+
+h4, h5, h6 {
+  font-weight: 500;
+  text-transform: none !important;
+}
+
+/* Subtitle chips: keep pill style but soften weight */
+.section-title .subtitle {
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none !important;
+}
+
+/* --- Service cards: subtle border, clean background --- */
+
+.service-box.style3 {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 16px !important;
+  background: #ffffff !important;
+  padding: 30px !important;
+  transition: border-color 0.3s ease !important;
+}
+
+.service-box.style3:hover {
+  border-color: rgba(116, 68, 253, 0.2) !important;
+  box-shadow: none !important;
+}
+
+.service-box.style3 .content h3 {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+}
+
+.service-box.style3 .content h3 a {
+  color: var(--title) !important;
+}
+
+.service-box.style3 .content h3 a:hover {
+  color: var(--theme) !important;
+}
+
+/* --- Fancy box cards (feature section) --- */
+
+.fancy-box.style3 {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+}
+
+/* WCU feature cards (Feature1 side panels) */
+.wcu-content .fancy-box {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+}
+
+/* --- FAQ accordion items --- */
+
+.accordion-item,
+.faq-item {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 12px !important;
+  margin-bottom: 12px;
+}
+
+/* --- Pricing cards --- */
+
+.pricing-box {
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  border-radius: 16px !important;
+}
+
+/* --- Work process boxes --- */
+
+.work-process-box.style1 {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 16px !important;
+  background: #ffffff !important;
+}
+
+/* --- Remove any thick decorative left borders on content --- */
+
+.about-content-list li::before,
+.feature-list li::before {
+  background: var(--theme) !important;
+}
+
+/* --- Vertical divider between text blocks --- */
+
+.cs-vertical-divider {
+  width: 1px;
+  background: rgba(0, 0, 0, 0.1);
+  align-self: stretch;
+  margin: 0 20px;
+}
+
+/* --- Feature box (Feature2 product cards) --- */
+
+.feature-box.style1 {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 14px !important;
+  background: #fafafa !important;
+}
+
+/* --- Blog cards --- */
+
+.blog-box {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 16px !important;
+}
+
+/* --- Counter section: reduce heading weight --- */
+
+.counter-box .counter span {
+  font-weight: 500 !important;
+}
+
+/* --- Testimonial cards --- */
+
+.testimonial-box {
+  border: 1px solid rgba(0, 0, 0, 0.07) !important;
+  border-radius: 16px !important;
+}
+
+/* --- Navigation: clean font weight --- */
+
+.cs_nav .cs_nav_list > li > a {
+  font-weight: 400 !important;
+}
+
+/* --- Heading inside about, choose, feature sections --- */
+
+.about-content h2,
+.wcu-content h2,
+.feature-content h2,
+.intro-content h1 {
+  font-weight: 400;
+}
+
+/* Mix: main title line heavy, subtitle line light */
+.title-light {
+  font-weight: 300;
+  color: var(--text);
+}
+
+/* --- Services section: give it breathing room --- */
+
+.service-section {
+  background: #fafafa;
+}
+
+/* --- Contact info cards: reduce oversized titles --- */
+
+.contact-info-box .title,
+.contact-info-box h3.title {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  word-break: break-word;
+}
+
+.contact-info-box h3.title a {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+/* Subtle horizontal rule inside cards when needed */
+.card-divider {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  margin: 16px 0;
+}

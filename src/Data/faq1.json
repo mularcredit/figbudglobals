@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How fast can you get something running for us?",
+    "desc": "Depends on what you need. A bulk SMS campaign can go live today. A website takes a few days to a week. For enterprise software, we do a scoping session first and most core systems are live within 72 hours of configuration. We move quickly because your business cannot afford to wait."
+  },
+  {
+    "title": "Do you work with small businesses, or only large companies?",
+    "desc": "We work with everyone — solo operators, small businesses, NGOs, and large enterprises. Whether you need a simple website or a full enterprise platform, we find a solution that makes sense for your scale and budget."
+  },
+  {
+    "title": "Can your systems handle M-Pesa payments?",
+    "desc": "Yes, natively. We have direct integrations with M-Pesa STK Push, B2C, and C2B APIs. Whether it's collecting payments, disbursing loans, or processing payroll — M-Pesa is built in, not patched on as an afterthought."
+  },
+  {
+    "title": "What happens after we launch?",
+    "desc": "We don't disappear after go-live. You get a dedicated support contact, access to our team during business hours, and 24/7 monitoring for critical systems. We treat clients as long-term partners, not just projects."
+  },
+  {
+    "title": "Where are you based, and do you serve clients outside Nairobi?",
+    "desc": "We're based in Nairobi at St. George's House, Parliament Road, but we work with clients across Kenya, East Africa, and beyond. Most of our work is done remotely, with on-site visits when it genuinely makes sense."
+  },
+  {
+    "title": "How much will this cost?",
+    "desc": "Every business is different, so we don't do one-size-fits-all pricing. Get in touch, tell us what you need, and we'll give you a straight, honest quote. No jargon, no surprises, no pressure."
+  }
+]
